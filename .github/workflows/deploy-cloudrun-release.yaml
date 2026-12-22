@@ -117,5 +117,5 @@ jobs:
         env:
           IMAGE_REF: asia-northeast1-docker.pkg.dev/ynufes-hp-cloudrun/release/tokiwa23@${{ steps.build.outputs.digest }}
         run: |
-          gcloud run services update hp-main --project=ynufes-hp-cloudrun --region=asia-northeast1 \
-            --container=tokiwa23 --image="$IMAGE_REF" --quiet
+          gcloud --quiet run services update hp-main --project=ynufes-hp-cloudrun --region=asia-northeast1 \
+            --container=tokiwa23 --image="$IMAGE_REF"

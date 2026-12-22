@@ -1,5 +1,6 @@
 name: Runtime security checks
 on:
+  workflow_call:
   pull_request:
   workflow_dispatch:
   schedule:

@@ -19,7 +19,7 @@
     "@types/node": "^20.19.43",
     "@typescript-eslint/parser": "^7.18.0",
     "eslint": "^8.57.1",
-    "eslint-config-prettier": "^9.1.2",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "nuxt": "^4.6.4",
     "nuxt-gtag": "^5.1.0",
